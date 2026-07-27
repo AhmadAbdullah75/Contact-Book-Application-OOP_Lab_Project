@@ -1,0 +1,15 @@
+# Binary outputs
+*.exe
+*.o
+*.obj
+*.out
+
+# IDE & system files
+.vs/
+.vscode/
+*.user
+*.suo
+*.log
+scratch/
+test_*.py
+test_*.txt
